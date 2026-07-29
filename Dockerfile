@@ -6,6 +6,6 @@ RUN npm ci --omit=dev
 
 COPY src/ ./src/
 
-EXPOSE 8001
+EXPOSE 8002
 
 CMD [ "node" , "src/index.js" ]
